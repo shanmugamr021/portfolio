@@ -8,7 +8,10 @@ import { HeroArt } from './HeroArt';
 // Opening shot. The sculpture is hidden here and grows in as the hero fades.
 export function Hero() {
   return (
-    <Scene id="top" label="Hello" tone="light" align="wide" anchor={[0.9, -2.5, 0, 0]} className="hero-scene">
+    <Scene id="top" label="Hello" tone="light" align="wide" anchor={[0.9, -2.5, 0, 0]}
+      className="hero-scene"
+      footer={<a className="scroll-cue" href="#services" aria-label="Scroll to services"><span /></a>}
+    >
       <div className="hero">
         <div className="hero-text">
           <p className="eyebrow rise" style={delay(0)}>{profile.title}</p>
@@ -27,7 +30,6 @@ export function Hero() {
         </div>
         <HeroArt />
       </div>
-      <a className="scroll-cue" href="#services" aria-label="Scroll to services"><span /></a>
     </Scene>
   );
 }

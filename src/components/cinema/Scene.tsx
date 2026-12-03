@@ -14,12 +14,13 @@ type Props = {
   anchor: Anchor;
   word?: string;
   className?: string;
+  footer?: ReactNode; // sits in the free strip under the shot, outside the scaled content
   children: ReactNode;
 };
 
 // One "shot" of the film. On wide screens its content is pinned in place and
 // fades through as you scroll; elsewhere it is an ordinary section.
-export function Scene({ id, label, tone, align = 'left', anchor, word, className = '', children }: Props) {
+export function Scene({ id, label, tone, align = 'left', anchor, word, className = '', footer, children }: Props) {
   return (
     <section
       id={id}
@@ -32,6 +33,7 @@ export function Scene({ id, label, tone, align = 'left', anchor, word, className
       <div className="scene-content">
         {word && <BigWord text={word} />}
         <div className="scene-inner">{children}</div>
+        {footer}
       </div>
     </section>
   );
