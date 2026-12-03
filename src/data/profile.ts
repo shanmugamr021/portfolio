@@ -1,4 +1,7 @@
 // From Shan's resume. No phone number or address.
+// Importing the PDF gives it a new address whenever it changes, so browsers never serve an old cached copy.
+import resumeUrl from '../assets/Shanmugam_Ramasamy_Resume.pdf?url';
+
 export const profile = {
   name: 'Shanmugam Ramasamy',
   firstName: 'Shanmugam',
@@ -17,10 +20,11 @@ export const profile = {
     { value: 2, suffix: '', label: 'Microsoft Azure certifications' },
   ],
   portrait: 'portrait.jpg',
+  resumeFileName: 'Shanmugam_Ramasamy_Resume_Dec2026.pdf', // name of the saved download
   links: {
     email: 'mailto:shanmugamr021@gmail.com',
     linkedin: 'https://www.linkedin.com/in/shanmugam-ramasamy-379a97205/',
     github: 'https://github.com/shanmugamr021',
-    resume: 'Shanmugam_Ramasamy_Resume.pdf', // public copy without phone; source in resume/resume.html
+    resume: resumeUrl, // public copy without phone; source in resume/resume.html
   },
 };

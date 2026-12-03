@@ -40,11 +40,12 @@ The design is called "Sunlit Studio": warm white `#fdfcf9`, yellow `#f8b82b`, bl
 ```text
 .
 ├── .github/workflows/deploy.yml   GitHub Pages deployment
-├── public/                        Files copied as they are (portrait, resume PDF)
+├── public/                        Files copied as they are (portrait)
 ├── resume/                        Source page of the public resume PDF
 ├── src/
 │   ├── main.tsx                   Entry point
 │   ├── App.tsx                    Page layout and section order
+│   ├── assets/                    Public resume PDF (gets a new address on each change)
 │   ├── data/                      All text content (edit here)
 │   ├── sections/                  One file per page section
 │   ├── components/
@@ -102,7 +103,7 @@ The workflow in `.github/workflows/deploy.yml` installs dependencies, runs `npm 
 | Certifications and education | `src/data/credentials.ts` |
 | Navigation labels | `src/data/index.ts` |
 | Portrait | `public/portrait.jpg` |
-| Resume | `resume/resume.html`, then print it to `public/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers) |
+| Resume | `resume/resume.html`, then print it to `src/assets/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers) and update `resumeFileName` in `src/data/profile.ts` |
 
 Everything in this repository is public, so keep private details, secrets and confidential work out of it.
 

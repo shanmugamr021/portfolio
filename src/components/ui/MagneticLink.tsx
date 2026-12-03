@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { useMagnetic } from '../../hooks/useMagnetic';
 
-type Props = { href: string; children: ReactNode; variant?: 'solid' | 'ghost' | 'small'; external?: boolean; download?: boolean };
+type Props = { href: string; children: ReactNode; variant?: 'solid' | 'ghost' | 'small'; external?: boolean; download?: string };
 
 export function MagneticLink({ href, children, variant = 'solid', external, download }: Props) {
   const magnetic = useMagnetic();
