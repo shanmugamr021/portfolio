@@ -9,6 +9,11 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
       <h3>{project.name}</h3>
       <p>{project.summary}</p>
       <ChipList items={project.stack} small />
+      {project.links?.map((l) => (
+        <a key={l.href} className="project-link" href={l.href} target="_blank" rel="noopener noreferrer">
+          {l.label}
+        </a>
+      ))}
     </TiltCard>
   );
 }

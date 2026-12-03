@@ -3,7 +3,7 @@ import { ContactLink } from '../components/cards/ContactLink';
 import { Scene } from '../components/cinema/Scene';
 import { SplitText } from '../components/ui/SplitText';
 
-const labels = { email: 'Email me', linkedin: 'LinkedIn', github: 'GitHub', resume: 'Resume' } as const;
+const labels = { email: 'Email me', linkedin: 'LinkedIn', github: 'GitHub', resume: 'Download resume' } as const;
 
 // Closing shot: the sculpture comes to centre, large, behind the black card.
 export function Contact() {

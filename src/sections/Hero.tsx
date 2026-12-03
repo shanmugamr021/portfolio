@@ -21,6 +21,7 @@ export function Hero() {
           <div className="hero-cta rise" style={delay(5)}>
             <MagneticLink href="#experience">See my experience</MagneticLink>
             <MagneticLink href="#contact" variant="ghost">Get in touch</MagneticLink>
+            <MagneticLink href={profile.links.resume} variant="ghost" download>Download resume</MagneticLink>
           </div>
           <div className="rise" style={delay(6)}><SocialLinks /></div>
         </div>

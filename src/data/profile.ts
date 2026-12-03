@@ -21,6 +21,6 @@ export const profile = {
     email: 'mailto:shanmugamr021@gmail.com',
     linkedin: 'https://www.linkedin.com/in/shanmugam-ramasamy-379a97205/',
     github: 'https://github.com/shanmugamr021',
-    resume: '', // TODO (task 7): a resume PDF without the phone number
+    resume: 'Shanmugam_Ramasamy_Resume.pdf', // public copy without phone; source in resume/resume.html
   },
 };

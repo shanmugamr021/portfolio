@@ -21,7 +21,7 @@
 .contact-card h2 { color: #fff; max-width: 14ch; margin-inline: auto; }
 .contact-card .hl::after { display: none !important; }
 .contact-card .hl { color: var(--yellow) !important; }
-.contact-card p { color: #ddd; font-size: 1.15rem; }
+.scene[data-tone] .contact-card p { color: #ddd; font-size: 1.15rem; }
 .contact-blob {
   position: absolute; width: 50%; aspect-ratio: 1; right: -15%; top: -30%; z-index: -1;
   background: var(--yellow); opacity: .14; border-radius: 62% 38% 54% 46% / 42% 58% 42% 58%;

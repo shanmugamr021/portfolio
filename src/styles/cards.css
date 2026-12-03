@@ -65,3 +65,4 @@
   align-self: flex-start; background: var(--ink); color: var(--yellow);
   font-weight: 800; padding: .3rem .8rem; border-radius: 999px; font-size: .85rem; margin-bottom: .6rem;
 }
+.project-link { display: inline-block; margin-top: .9rem; font-weight: 700; color: inherit; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 4px; }

@@ -2,7 +2,7 @@
 
 A static 3D portfolio site for Shanmugam Ramasamy, Full-Stack Developer and Azure Engineer.
 
-Address once deployed: https://shanmugamr021.github.io/portfolio/
+Live site: https://shanmugamr021.github.io/portfolio/
 
 ## What is on the site
 
@@ -12,10 +12,10 @@ Address once deployed: https://shanmugamr021.github.io/portfolio/
 | Services | What I build |
 | About | Summary and headline numbers |
 | Skills | Icon tiles, one shot per skill group |
-| Projects | AI Director Studio (case study coming soon) |
+| Projects | AI Director Studio (case study coming soon) and this portfolio |
 | Experience | One shot per role |
 | Credentials | Certifications and education |
-| Contact | Email, LinkedIn and GitHub |
+| Contact | Email, LinkedIn, GitHub and resume download |
 
 The design is called "Sunlit Studio": warm white `#fdfcf9`, yellow `#f8b82b`, black `#151515` and gold text `#b97f00`.
 
@@ -40,7 +40,8 @@ The design is called "Sunlit Studio": warm white `#fdfcf9`, yellow `#f8b82b`, bl
 ```text
 .
 ├── .github/workflows/deploy.yml   GitHub Pages deployment
-├── public/                        Files copied as they are (portrait)
+├── public/                        Files copied as they are (portrait, resume PDF)
+├── resume/                        Source page of the public resume PDF
 ├── src/
 │   ├── main.tsx                   Entry point
 │   ├── App.tsx                    Page layout and section order
@@ -101,13 +102,13 @@ The workflow in `.github/workflows/deploy.yml` installs dependencies, runs `npm 
 | Certifications and education | `src/data/credentials.ts` |
 | Navigation labels | `src/data/index.ts` |
 | Portrait | `public/portrait.jpg` |
+| Resume | `resume/resume.html`, then print it to `public/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers) |
 
 Everything in this repository is public, so keep private details, secrets and confidential work out of it.
 
 ## Still to do
 
 - Case study for AI Director Studio
-- Resume download
 - Favicon and social preview image
 - Accessibility and performance audit
 - Optional 3D avatar
