@@ -1,0 +1,121 @@
+/* ---------- Scenes as ordinary sections (phones, reduced motion) ---------- */
+.scene { position: relative; padding: clamp(4rem, 10vw, 7rem) 0; overflow: clip; }
+.scene-content { position: relative; }
+.scene-inner { position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; padding: 0 var(--pad); }
+.scene h2 { font-size: clamp(2.2rem, 6vw, 4.6rem); }
+.scene .lead { max-width: 40ch; }
+.hero-scene { padding-top: clamp(1rem, 3vw, 2rem); }
+.backdrop { z-index: 1 !important; }
+
+html:not(.cinema) .scene[data-tone='dark'] { background: var(--ink); }
+html:not(.cinema) .scene[data-tone='yellow'] { background: var(--yellow); }
+html:not(.cinema) .scene[data-tone='cream'] { background: #f6efe0; }
+
+/* Text colours follow each scene's tone. */
+.scene[data-tone='dark'] .scene-content { color: #fff; }
+.scene[data-tone='dark'] .eyebrow { color: var(--yellow); }
+.scene[data-tone='dark'] .lead { color: #d6d6d6; }
+.scene[data-tone='dark'] .hl { color: var(--yellow); }
+.scene[data-tone='dark'] .hl::after { display: none; }
+.scene[data-tone='yellow'] .eyebrow { color: var(--ink); }
+.scene[data-tone='yellow'] .eyebrow::before { background: var(--ink); }
+.scene[data-tone='yellow'] .hl::after { background: #fff; }
+.scene[data-tone='yellow'] p { color: #1f1f1f; }
+.scene[data-tone='yellow'] .stat:first-child { background: var(--ink); color: #fff; }
+.scene[data-tone='yellow'] .stat:first-child span { color: #eee; }
+
+/* Giant outline word behind a scene. */
+.big-word {
+  position: absolute; top: 0; right: -1vw; z-index: 0; pointer-events: none; user-select: none;
+  font-size: clamp(5.5rem, 24vw, 22rem); font-weight: 900; line-height: .8; letter-spacing: -.05em; white-space: nowrap;
+  color: transparent; -webkit-text-stroke: 2px rgba(21, 21, 21, .08);
+}
+.big-word.layer { translate: var(--py, 0) 0; }
+.scene[data-tone='dark'] .big-word { -webkit-text-stroke-color: rgba(255, 255, 255, .09); }
+.scene[data-tone='yellow'] .big-word { -webkit-text-stroke-color: rgba(21, 21, 21, .14); }
+
+/* Scene content pieces */
+.about-copy p { font-size: 1.05rem; max-width: 58ch; margin: 0 0 .8rem; }
+.stats-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1.6rem; max-width: 640px; }
+.stats-row .stat { flex-direction: column; align-items: flex-start; gap: .3rem; padding: 1.1rem 1.2rem; }
+.stats-row .stat strong { font-size: clamp(2rem, 3.6vw, 2.8rem); }
+.stats-row .stat > span { font-size: .85rem; line-height: 1.3; }
+.role-title { margin-bottom: .4rem; }
+.role-org { font-size: clamp(1.2rem, 2.2vw, 1.6rem); font-weight: 700; color: var(--gold-text); margin: 0 0 1.4rem; }
+.role-points { margin: 0; padding-left: 1.1rem; max-width: 56ch; color: #333; font-size: 1.02rem; }
+.role-points li + li { margin-top: .45rem; }
+.role-points li::marker { color: var(--gold); }
+.project-list { display: grid; gap: 1rem; max-width: 560px; color: var(--ink); }
+.skill-tiles { margin-top: 1.5rem; }
+
+/* ---------- Film mode (wide screens) ---------- */
+html.cinema body { background: var(--bg); transition: background-color .9s ease, color .9s ease; }
+html.cinema[data-tone='dark'] body { background: var(--ink); }
+html.cinema[data-tone='yellow'] body { background: var(--yellow); }
+html.cinema[data-tone='cream'] body { background: #f6efe0; }
+html.cinema[data-tone='dark'] .brand { color: #fff; }
+html.cinema .scrolled .nav { background: transparent; box-shadow: none; backdrop-filter: none; }
+
+.cinema .scene { height: 140vh; padding: 0; overflow: visible; }
+.cinema .scene-content {
+  position: fixed; inset: 0; z-index: 2; display: flex; align-items: center;
+  padding: 64px 0 56px; opacity: var(--so, 0); pointer-events: none;
+}
+.cinema .scene.active .scene-content { pointer-events: auto; }
+.cinema .scene-inner { width: 100%; flex: none; scale: var(--fit, 1); }
+
+/* Layouts: text on one side, the sculpture on the other. */
+.cinema .align-left .scene-inner > * { max-width: min(600px, 52vw); }
+.cinema .align-right .scene-inner { display: flex; flex-direction: column; align-items: flex-end; }
+.cinema .align-right .scene-inner > * { max-width: min(600px, 52vw); width: 100%; }
+.cinema .align-center .scene-inner { display: flex; justify-content: center; }
+
+/* Each element drifts at its own speed as the scene passes: entering from below, leaving upwards. */
+.cinema .scene-inner > * { transform: translate3d(0, calc(var(--sm, 0) * var(--k, 1) * 50px), 0); }
+.cinema .scene-inner > :nth-child(1) { --k: .6; }
+.cinema .scene-inner > :nth-child(2) { --k: 1; }
+.cinema .scene-inner > :nth-child(3) { --k: 1.5; }
+.cinema .scene-inner > :nth-child(4) { --k: 2; }
+.cinema .scene-inner > :nth-child(5) { --k: 2.5; }
+
+/* Heading words slide through their masks with the scroll. */
+.cinema .scene .split .w > span {
+  transition: none;
+  transform: translateY(calc(var(--sm, 0) * (110% + var(--i) * 20%)));
+}
+/* In film mode the shot itself fades; nothing inside waits for its own reveal. */
+.cinema .scene .reveal { opacity: 1; clip-path: none; transition-delay: 0s; }
+.cinema .scene .reveal:not(.tilt) { transform: none; }
+.cinema .scene .reveal.tilt:not(.in) { transform: none; }
+
+/* The big word slides across the frame. */
+.cinema .big-word {
+  top: 50%; right: auto; left: 50%;
+  translate: calc(-50% - var(--sp, 0) * 45vw) -50%;
+  font-size: min(26vw, 48vh);
+}
+
+.cinema .hero { width: 100%; min-height: 0; }
+
+/* Chapter marker */
+.scene-counter {
+  position: fixed; left: var(--pad); bottom: 1.6rem; z-index: 40;
+  display: flex; align-items: baseline; gap: .5rem; font-weight: 700; pointer-events: none;
+  mix-blend-mode: difference; color: #fff;
+}
+.sc-num { font-size: 1.6rem; }
+.sc-total { opacity: .6; }
+.sc-label { margin-left: .6rem; text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; opacity: .8; }
+
+@media (max-width: 860px) {
+  .stats-row { grid-template-columns: 1fr; }
+}
+
+/* Keep every shot inside one screen height. */
+.cinema .scene h2 { font-size: min(4.6rem, 7.5vh, 6vw); }
+.cinema .about-copy p { font-size: min(1.02rem, 2.1vh); margin-bottom: .5rem; }
+.cinema .stats-row { margin-top: 1rem; }
+.cinema .stats-row .stat { padding: min(1.1rem, 1.8vh) 1.1rem; }
+.cinema .role-points { font-size: min(1.02rem, 2.2vh); }
+.cinema .skill-tile { padding: min(.75rem, 1.2vh) .9rem; }
+.cinema .edu-item, .cinema .cert { padding-block: min(1rem, 1.6vh); }

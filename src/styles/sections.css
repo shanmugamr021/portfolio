@@ -1,0 +1,40 @@
+.period { margin: 0 0 .4rem; font-weight: 700; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+
+.credentials { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+.sub-h { font-size: clamp(1.5rem, 3vw, 2rem); margin-top: 1rem; }
+.certs { display: grid; gap: 1rem; }
+.edu { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.edu-item {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center;
+  background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 1rem 1.2rem;
+}
+.edu-item div { display: grid; }
+.edu-item div span { color: var(--muted); font-size: .92rem; }
+.edu-icon { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: 14px; background: var(--yellow-soft); font-size: 1.3rem; }
+.edu-item .period { margin: 0; white-space: nowrap; }
+.contact-card {
+  position: relative; overflow: hidden; isolation: isolate; text-align: center;
+  background: var(--ink); color: #fff; border-radius: calc(var(--radius) * 1.5);
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 5vw, 4rem);
+}
+.contact-card h2 { color: #fff; max-width: 14ch; margin-inline: auto; }
+.contact-card .hl::after { display: none !important; }
+.contact-card .hl { color: var(--yellow) !important; }
+.contact-card p { color: #ddd; font-size: 1.15rem; }
+.contact-blob {
+  position: absolute; width: 50%; aspect-ratio: 1; right: -15%; top: -30%; z-index: -1;
+  background: var(--yellow); opacity: .14; border-radius: 62% 38% 54% 46% / 42% 58% 42% 58%;
+  animation: morph 12s ease-in-out infinite;
+}
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; list-style: none; padding: 0; margin: 2rem 0 0; }
+.contact-card .btn { background: #fff; color: var(--ink); }
+
+@media (max-width: 860px) {
+  .credentials { grid-template-columns: 1fr; }
+  .edu-item { grid-template-columns: auto 1fr; }
+  .edu-item .period { grid-column: 2; }
+}
+
+.edu-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; }
+.edu-item .edu-meta b { background: var(--yellow-soft); color: var(--ink); font-size: .8rem; padding: .15rem .6rem; border-radius: 999px; }

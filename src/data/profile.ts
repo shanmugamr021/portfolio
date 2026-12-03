@@ -1,0 +1,26 @@
+// From Shan's resume. No phone number or address.
+export const profile = {
+  name: 'Shanmugam Ramasamy',
+  firstName: 'Shanmugam',
+  role: 'Full-Stack Developer and Azure Engineer',
+  title: 'Lead II, Software Engineering',
+  intro:
+    'Full-stack developer and Azure engineer with 12 years of experience building web applications in .NET, React and Angular, and shipping them on Microsoft Azure.',
+  about: [
+    'I build high-performance, scalable backend APIs in C# and .NET 8, and responsive front ends in React (TypeScript) and Angular.',
+    'On Azure I work with Function Apps, App Services and Storage Accounts, and I keep delivery moving with automated CI/CD YAML pipelines in Azure DevOps.',
+    'I lead teams through agile delivery, code reviews and production support, and I care about security, reliability and clean, testable code.',
+  ],
+  stats: [
+    { value: 12, suffix: '+', label: 'years building for the web' },
+    { value: 5, suffix: '', label: 'companies, from engineer to lead' },
+    { value: 2, suffix: '', label: 'Microsoft Azure certifications' },
+  ],
+  portrait: 'portrait.jpg',
+  links: {
+    email: 'mailto:shanmugamr021@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/shanmugam-ramasamy-379a97205/',
+    github: 'https://github.com/shanmugamr021',
+    resume: '', // TODO (task 7): a resume PDF without the phone number
+  },
+};
