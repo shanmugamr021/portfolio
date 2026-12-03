@@ -39,7 +39,7 @@ h2.reveal { opacity: 1; transform: none; }
   66% { border-radius: 55% 45% 64% 36% / 38% 62% 38% 62%; }
 }
 @keyframes marquee { to { transform: translateX(-50%); } }
-@keyframes cue { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+@keyframes cue { 50% { transform: translateY(5px); } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

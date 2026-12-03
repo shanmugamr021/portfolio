@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <Scene id="top" label="Hello" tone="light" align="wide" anchor={[0.9, -2.5, 0, 0]}
       className="hero-scene"
-      footer={<a className="scroll-cue" href="#services" aria-label="Scroll to services"><span /></a>}
+      footer={<a className="scroll-cue" href="#services">Scroll down <span aria-hidden="true">↓</span></a>}
     >
       <div className="hero">
         <div className="hero-text">
