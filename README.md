@@ -103,7 +103,7 @@ The workflow in `.github/workflows/deploy.yml` installs dependencies, runs `npm 
 | Certifications and education | `src/data/credentials.ts` |
 | Navigation labels | `src/data/index.ts` |
 | Portrait | `public/portrait.jpg` |
-| Resume | `resume/resume.html`, then print it to `src/assets/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers) and update `resumeFileName` in `src/data/profile.ts` |
+| Resume | `resume/resume.html`, then print it to `src/assets/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers). The download name stays the same |
 
 Everything in this repository is public, so keep private details, secrets and confidential work out of it.
 

@@ -20,7 +20,7 @@ export const profile = {
     { value: 2, suffix: '', label: 'Microsoft Azure certifications' },
   ],
   portrait: 'portrait.jpg',
-  resumeFileName: 'Shanmugam_Ramasamy_Resume_Dec2026_v2.pdf', // name of the saved download
+  resumeFileName: 'Shanmugam_Ramasamy_AI_Fullstack_Azure_developer.pdf', // fixed name of the saved download (the link address changes by itself)
   links: {
     email: 'mailto:shanmugamr021@gmail.com',
     linkedin: 'https://www.linkedin.com/in/shanmugam-ramasamy-379a97205/',
