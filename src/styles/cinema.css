@@ -64,7 +64,7 @@ html.cinema .scrolled .nav { background: transparent; box-shadow: none; backdrop
 .cinema .scene.active .scene-content { pointer-events: auto; }
 .cinema .scene-inner { width: 100%; flex: none; scale: var(--fit, 1); }
 
-/* Layouts: text on one side, the sculpture on the other. */
+/* Layouts: text on one side, the 3D object on the other. */
 .cinema .align-left .scene-inner > * { max-width: min(600px, 52vw); }
 .cinema .align-right .scene-inner { display: flex; flex-direction: column; align-items: flex-end; }
 .cinema .align-right .scene-inner > * { max-width: min(600px, 52vw); width: 100%; }
@@ -119,3 +119,21 @@ html.cinema .scrolled .nav { background: transparent; box-shadow: none; backdrop
 .cinema .role-points { font-size: min(1.02rem, 2.2vh); }
 .cinema .skill-tile { padding: min(.75rem, 1.2vh) .9rem; }
 .cinema .edu-item, .cinema .cert { padding-block: min(1rem, 1.6vh); }
+
+/* The story line told in each shot. */
+.story {
+  display: flex; align-items: center; gap: .6rem; margin: 1.2rem 0 0; max-width: 46ch;
+  font-size: .95rem; font-weight: 700; line-height: 1.4; color: var(--ink);
+}
+.story::before { content: ''; flex: none; width: 4px; height: 2.4em; border-radius: 4px; background: var(--yellow); }
+.scene[data-tone='dark'] .story { color: #fff; }
+.scene[data-tone='yellow'] .story::before { background: var(--ink); }
+.hero-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.4rem; margin-top: 1.6rem; }
+.hero-foot .socials, .hero-foot .story { margin: 0; }
+.scene[data-tone] .contact-card p.contact-next { margin-top: .4rem; font-size: .95rem; font-weight: 700; color: var(--yellow); }
+
+/* Skills keep to the left so the tree has room to grow branches. */
+.cinema .skills-scene.align-left .scene-inner > * { max-width: min(760px, 58vw); }
+
+/* The footer must sit above the last shot, which covers the whole screen, so that its link can be clicked. */
+.cinema .footer { position: relative; z-index: 3; justify-content: flex-end; max-width: none; padding-block: 1rem; }

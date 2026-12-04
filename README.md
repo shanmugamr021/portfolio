@@ -21,7 +21,7 @@ The design is called "Sunlit Studio": warm white `#fdfcf9`, yellow `#f8b82b`, bl
 
 ## How scrolling works
 
-- **Wide screens** (at least 900 x 560) play like a film. Text stays in place and changes shot by shot, while one 3D sculpture moves between positions. A counter shows the current shot.
+- **Wide screens** (at least 900 x 560) play like a film. Text stays in place and changes shot by shot, while one 3D object moves and evolves with the story: a seed that grows into a tree through the career, with its own detail on every other shot. A counter shows the current shot.
 - **Phones, small windows and reduced motion** get a normal stacked page.
 - The 3D code is loaded separately. If WebGL is not available, the text is still readable.
 
@@ -55,7 +55,7 @@ The design is called "Sunlit Studio": warm white `#fdfcf9`, yellow `#f8b82b`, bl
 │   │   ├── skills/                Skill groups, tiles and icons
 │   │   └── ui/                    Small shared pieces
 │   ├── hooks/                     Scroll, motion and pointer behaviour
-│   ├── scene/                     3D scenes (hero and moving sculpture)
+│   ├── scene/                     3D scenes (hero, and the evolving object in scene/evolution)
 │   └── styles/                    CSS split by area
 ├── index.html                     Page title and description
 ├── vite.config.ts
@@ -102,7 +102,9 @@ The workflow in `.github/workflows/deploy.yml` installs dependencies, runs `npm 
 | Work history | `src/data/experience.ts` |
 | Certifications and education | `src/data/credentials.ts` |
 | Navigation labels | `src/data/index.ts` |
-| Portrait | `public/portrait.jpg` |
+| Portrait | `public/portrait.jpg`, and redraw its cut-out outline in `src/assets/portrait-mask.svg` |
+| Link preview image | `resume/og.html`, then screenshot it to `public/og.png` (1200 x 630) |
+| Career chapters | `src/components/journey/chapters.ts` |
 | Resume | `resume/resume.html`, then print it to `src/assets/Shanmugam_Ramasamy_Resume.pdf` (A4, no headers). The download name stays the same |
 
 Everything in this repository is public, so keep private details, secrets and confidential work out of it.
@@ -110,6 +112,5 @@ Everything in this repository is public, so keep private details, secrets and co
 ## Still to do
 
 - Case study for AI Director Studio
-- Favicon and social preview image
 - Accessibility and performance audit
 - Optional 3D avatar

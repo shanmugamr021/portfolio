@@ -5,7 +5,8 @@ import { SplitText } from '../components/ui/SplitText';
 
 export function About() {
   return (
-    <Scene id="about" label="About" tone="yellow" align="left" anchor={[0.55, -0.2, 1.1, 4.6]} word="About">
+    <Scene id="about" label="About" tone="yellow" align="left" anchor={[0.55, -0.2, 1, 4.6]} stage="roots" word="About"
+      note="Deep roots: twelve years in the making.">
       <p className="eyebrow">About me</p>
       <h2 className="reveal"><SplitText text="Twelve years of shipping real software" highlight="real" /></h2>
       <div className="about-copy">

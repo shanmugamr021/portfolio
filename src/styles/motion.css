@@ -31,7 +31,6 @@ h2.reveal { opacity: 1; transform: none; }
 .cursor.hover { width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(255, 255, 255, 1); }
 
 @keyframes rise { from { opacity: 0; transform: translateY(60%); } to { opacity: 1; transform: none; } }
-@keyframes portrait-in { from { opacity: 0; transform: translateX(-50%) translateY(40px) scale(.94); } to { opacity: 1; transform: translateX(-50%); } }
 @keyframes pop { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
 @keyframes morph {
   0%, 100% { border-radius: 62% 38% 54% 46% / 42% 58% 42% 58%; }

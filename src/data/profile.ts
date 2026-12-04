@@ -8,7 +8,7 @@ export const profile = {
   role: 'Full-Stack Developer and Azure Engineer',
   title: 'Lead II, Software Engineering',
   intro:
-    'Full-stack developer and Azure engineer with 12 years of experience building web applications in .NET, React and Angular, and shipping them on Microsoft Azure.',
+    'Full-stack developer and Azure engineer. I build web applications in .NET, React and Angular and ship them on Microsoft Azure, using AI-driven development with GitHub Copilot, Claude and ChatGPT.',
   about: [
     'I build high-performance, scalable backend APIs in C# and .NET 8, and responsive front ends in React (TypeScript) and Angular. I use GitHub Copilot, ChatGPT and Claude to prototype and debug faster, and I review what they produce.',
     'On Azure I work with Function Apps, App Services and Storage Accounts, and I keep delivery moving with automated CI/CD YAML pipelines in Azure DevOps.',

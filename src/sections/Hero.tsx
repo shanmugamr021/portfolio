@@ -5,10 +5,10 @@ import { SocialLinks } from '../components/ui/SocialLinks';
 import { delay } from '../components/ui/delay';
 import { HeroArt } from './HeroArt';
 
-// Opening shot. The sculpture is hidden here and grows in as the hero fades.
+// Opening shot: half the tree reaches in from the left edge, then the text and the portrait.
 export function Hero() {
   return (
-    <Scene id="top" label="Hello" tone="light" align="wide" anchor={[0.9, -2.5, 0, 0]}
+    <Scene id="top" label="Hello" tone="light" align="wide" anchor={[-0.9, -0.15, 2, 0]} stage="hero"
       className="hero-scene"
       footer={<a className="scroll-cue" href="#services">Scroll down <span aria-hidden="true">↓</span></a>}
     >
@@ -18,7 +18,6 @@ export function Hero() {
           <h1>
             <span className="line"><span className="rise" style={delay(1)}>Hi, I'm</span></span>
             <span className="line"><span className="rise hl" style={delay(2)}>{profile.firstName}</span></span>
-            <span className="h1-sub rise" style={delay(3)}>{profile.role}</span>
           </h1>
           <p className="lead rise" style={delay(4)}>{profile.intro}</p>
           <div className="hero-cta rise" style={delay(5)}>
@@ -26,7 +25,9 @@ export function Hero() {
             <MagneticLink href="#contact" variant="ghost">Get in touch</MagneticLink>
             <MagneticLink href={profile.links.resume} variant="ghost" download={profile.resumeFileName}>Download resume</MagneticLink>
           </div>
-          <div className="rise" style={delay(6)}><SocialLinks /></div>
+          <div className="rise hero-foot" style={delay(6)}>
+            <SocialLinks />
+          </div>
         </div>
         <HeroArt />
       </div>

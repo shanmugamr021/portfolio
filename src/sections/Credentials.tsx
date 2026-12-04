@@ -6,7 +6,8 @@ import { SplitText } from '../components/ui/SplitText';
 
 export function Credentials() {
   return (
-    <Scene label="Certifications and education" tone="cream" align="wide" anchor={[0.86, 2, 0.45, 19]} word="Learn">
+    <Scene label="Certifications and education" tone="cream" align="wide" anchor={[0.84, 1.55, 0.62, 19]} stage="awards" word="Learn"
+      note="Milestones along the way: degrees, then Azure certifications.">
       <p className="eyebrow">Credentials</p>
       <h2 className="reveal"><SplitText text="Certifications and education" highlight="education" /></h2>
       <div className="credentials">
