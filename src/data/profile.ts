@@ -10,7 +10,7 @@ export const profile = {
   intro:
     'Full-stack developer and Azure engineer with 12 years of experience building web applications in .NET, React and Angular, and shipping them on Microsoft Azure.',
   about: [
-    'I build high-performance, scalable backend APIs in C# and .NET 8, and responsive front ends in React (TypeScript) and Angular.',
+    'I build high-performance, scalable backend APIs in C# and .NET 8, and responsive front ends in React (TypeScript) and Angular. I use GitHub Copilot, ChatGPT and Claude to prototype and debug faster, and I review what they produce.',
     'On Azure I work with Function Apps, App Services and Storage Accounts, and I keep delivery moving with automated CI/CD YAML pipelines in Azure DevOps.',
     'I lead teams through agile delivery, code reviews and production support, and I care about security, reliability and clean, testable code.',
   ],
@@ -20,7 +20,7 @@ export const profile = {
     { value: 2, suffix: '', label: 'Microsoft Azure certifications' },
   ],
   portrait: 'portrait.jpg',
-  resumeFileName: 'Shanmugam_Ramasamy_Resume_Dec2026.pdf', // name of the saved download
+  resumeFileName: 'Shanmugam_Ramasamy_Resume_Dec2026_v2.pdf', // name of the saved download
   links: {
     email: 'mailto:shanmugamr021@gmail.com',
     linkedin: 'https://www.linkedin.com/in/shanmugam-ramasamy-379a97205/',

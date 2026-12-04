@@ -9,6 +9,7 @@ export const experience: Role[] = [
     points: [
       'Security hardening, encryption in transit, and full-stack development in .NET 8 and React.',
       'Building backend services in C#, .NET 8 and ASP.NET Core Web API behind React (TypeScript) interfaces.',
+      'Using GitHub Copilot, ChatGPT and Claude to write, refactor, debug, test and document code, with all output reviewed and tested.',
       'Maintaining Azure DevOps CI/CD YAML pipelines, with code reviews and unit testing.',
     ],
   },

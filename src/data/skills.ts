@@ -21,6 +21,10 @@ export const skillGroups: SkillGroup[] = [
     group: 'Testing and tools',
     items: ['Jasmine', 'Selenium', 'Unit Testing', 'Git', 'Jira', 'Confluence', 'Postman', 'Visual Studio', 'VS Code', 'Agile / Scrum'],
   },
+  {
+    group: 'AI tools and practices',
+    items: ['GitHub Copilot', 'ChatGPT', 'Claude', 'Vibe Coding', 'Prompt Engineering'],
+  },
 ];
 
 export const allSkills = skillGroups.flatMap((g) => g.items);

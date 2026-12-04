@@ -1,12 +1,12 @@
 import type { IconType } from 'react-icons';
 import {
-  SiAngular, SiBootstrap, SiConfluence, SiDotnet, SiGit, SiHtml5, SiJasmine, SiJavascript, SiJira, SiJquery,
+  SiAngular, SiBootstrap, SiClaude, SiConfluence, SiDotnet, SiGit, SiGithubcopilot, SiHtml5, SiJasmine, SiJavascript, SiJira, SiJquery,
   SiMongodb, SiPostman, SiPrimeng, SiReact, SiSass, SiSelenium, SiTypescript, SiYaml,
 } from 'react-icons/si';
 import {
-  TbApi, TbBolt, TbBrandAngular, TbBrandCSharp, TbBrandCss3, TbBrandVisualStudio, TbBrandVscode, TbCode,
-  TbDatabase, TbDatabaseCog, TbDatabaseSearch, TbFileCode, TbFunction, TbHexagons, TbInfinity, TbLink,
-  TbRefresh, TbSitemap, TbSparkles, TbSql, TbStack2, TbTemplate, TbTestPipe,
+  TbApi, TbBolt, TbBrandAngular, TbBrandCSharp, TbBrandCss3, TbBrandOpenai, TbBrandVisualStudio, TbBrandVscode, TbCode,
+  TbDatabase, TbDatabaseCog, TbDatabaseSearch, TbFileCode, TbFunction, TbHexagons, TbInfinity, TbLink, TbMessageChatbot,
+  TbRefresh, TbSitemap, TbSparkles, TbSql, TbStack2, TbTemplate, TbTestPipe, TbWand,
 } from 'react-icons/tb';
 import { VscAzure, VscAzureDevops } from 'react-icons/vsc';
 
@@ -62,6 +62,11 @@ const icons: Record<string, SkillIcon> = {
   'Visual Studio': { Icon: TbBrandVisualStudio, color: '#5c2d91' },
   'VS Code': { Icon: TbBrandVscode, color: '#007acc' },
   'Agile / Scrum': { Icon: TbRefresh, color: '#151515' },
+  'GitHub Copilot': { Icon: SiGithubcopilot, color: '#151515' },
+  ChatGPT: { Icon: TbBrandOpenai, color: '#10a37f' },
+  Claude: { Icon: SiClaude, color: '#d97757' },
+  'Vibe Coding': { Icon: TbWand, color: '#b97f00' },
+  'Prompt Engineering': { Icon: TbMessageChatbot, color: '#b97f00' },
 };
 
 export const iconFor = (skill: string): SkillIcon => icons[skill] ?? { Icon: TbCode, color: '#151515' };
